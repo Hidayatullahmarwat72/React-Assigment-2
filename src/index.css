@@ -1,0 +1,38 @@
+/* src/style.css */
+
+.profile-card {
+  background-color: #f9f9f9;
+  text-align: center;
+  margin: 20px auto;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.profile-image {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile-name {
+  font-size: 24px;
+  margin: 10px 0;
+}
+
+.skills-list {
+  list-style-type: none;
+  padding: 0;
+}
+
+.skills-list li {
+  margin: 5px 0;
+}
+
+.contact-button {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-button:hover {
+  opacity: 0.8;
+}
